@@ -1,0 +1,24 @@
+fileFormatVersion: 2
+guid: 246838ec0d592e945a1cb990ee3f572f
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - buttonAudioSource: {instanceID: 0}
+  - hiccupAudioSource: {instanceID: 0}
+  - jumpAudioSource: {instanceID: 0}
+  - ufoLiftAudioSource: {instanceID: 0}
+  - gameOverAudioSource: {instanceID: 0}
+  - songAudioSource: {instanceID: 0}
+  - buttonSound: {instanceID: 0}
+  - hiccupSound: {fileID: 8300000, guid: c69f467f4c613bf47a26bf78bb4e6c19, type: 3}
+  - jumpSound: {fileID: 8300000, guid: 7eae3c5b31d36044b98555c9e12824a3, type: 3}
+  - ufoLift: {fileID: 8300000, guid: b93b5cee0268648429418fafb3bf5081, type: 3}
+  - gameOverSound: {fileID: 8300000, guid: c43d84acc849afd4e98bf49c937ac12d, type: 3}
+  - song: {fileID: 8300000, guid: 7d0bbbc9f9f12734c93f276127e0ff2b, type: 3}
+  - gameManager: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
