@@ -2402,7 +2402,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   player: {fileID: 1170457739}
-  offset: {x: -16.2, y: 24, z: -16}
+  offset: {x: -18.2, y: 24.94, z: -16}
   smoothSpeed: 5
 --- !u!1001 &1198489264
 PrefabInstance:

@@ -8,14 +8,20 @@ public class Camera : MonoBehaviour
     [SerializeField] private Vector3 offset;
     public float smoothSpeed = 5f;
 
-    void LateUpdate()
+    private void Start()
     {
         if (player != null)
         {
-            Vector3 desiredPosition = player.position + offset;
-            Vector3 smoothedPosition = Vector3.Lerp(transform.position, desiredPosition, smoothSpeed * Time.deltaTime);
-            transform.position = smoothedPosition;
+            offset = transform.position - player.position;
         }
+    }
+
+    private void LateUpdate()
+    {
+        if (player == null) return;
+
+        Vector3 desiredPosition = player.position + offset;
+        transform.position = Vector3.Lerp(transform.position, desiredPosition, smoothSpeed * Time.deltaTime);
     }
 
     public void StopFollow()

@@ -64,6 +64,10 @@ PrefabInstance:
       propertyPath: m_ConstrainProportionsScale
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 467444263769857967, guid: 775384af1caa7b340a24bdf08f939c07, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 775384af1caa7b340a24bdf08f939c07, type: 3}
       propertyPath: m_Name
       value: Alien
@@ -199,4 +203,4 @@ MonoBehaviour:
   raycastLength: 1.2
   raycastOffset: 1.1
   audioManager: {fileID: 0}
-  waterParticles: {fileID: 4891211828411088364, guid: f2cb4085d7e01184ea7191aa868887f3, type: 3}
+  jumpCooldown: 0.5

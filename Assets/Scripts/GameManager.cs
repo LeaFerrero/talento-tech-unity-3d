@@ -74,7 +74,7 @@ public class GameManager : MonoBehaviour
         if (GetSceneIndex() > 1)
         {
             totalWineBottles = GameObject.Find("WineBottles").transform.childCount;
-            hud = FindObjectOfType<HUD>();
+            hud = FindFirstObjectByType<HUD>();
             hud.AddTotalCollectiblesToHUD(totalWineBottles); 
         }
     }
