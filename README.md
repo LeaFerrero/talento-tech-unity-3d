@@ -35,13 +35,13 @@ El jugador debe desplazarse por el escenario, girar para orientarse y saltar obs
 
 ## Fin del Juego
 
-- **Victoria:** Se alcanza al recolectar las 9 botellas de vino y regresar al OVNI dentro del límite de tiempo.
-- **Derrota (_Game Over_):** Ocurre si el temporizador llega a `0` antes de completar la recolección y volver a la nave, desplegando opciones para **Reiniciar la partida** o **Volver al Menú Principal**.
+- **Victoria:** Se alcanza al recolectar las 9 botellas de vino y regresar al OVNI dentro del límite de tiempo; al ganar, se vuelve automáticamente al **Menú Principal**.
+- **Derrota (_Game Over_):** Ocurre si el temporizador llega a `0` antes de completar la recolección y volver a la nave, o si el jugador cae al agua. En ambos casos se reinicia directamente el nivel.
 
 ## Créditos y Recursos
 
 - **Motor de juego:** Unity 6 (3D)
-- **Assets y audio:** Recursos utilizados para el desarrollo académico del curso Talento Tech Unity 3D _(podés detallar aquí los packs específicos de modelos 3D, música o efectos de sonido si querés listarlos con enlace)_.
+- **Assets y audio:** Recursos utilizados para el desarrollo académico del curso Talento Tech Unity 3D.
 
 ## Autor
 
