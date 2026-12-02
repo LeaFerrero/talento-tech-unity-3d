@@ -13,14 +13,12 @@ Esta es la entrega del proyecto final para el curso de Talento Tech Unity 3D, de
 - **Saltar:** Tecla `Espacio`.
 - **Silenciar / Activar sonido:** Tecla `N`.
 
-_(Nota: Si en tu proyecto el giro también responde a flechas o una tecla específica, podés ajustarlo en esta sección)._
-
 ## Interfaz (HUD)
 
 Durante la partida, la pantalla muestra la información clave en tiempo real:
 
-- **Temporizador:** Cuenta regresiva del tiempo restante para completar la misión.
-- **Contador de botellas:** Progreso de botellas recolectadas sobre el total de **9 botellas**.
+- **Contador de botellas de vino (esquina superior izquierda):** progreso de botellas recolectadas sobre el total de 9 botellas.
+- **Temporizador (esquina superior derecha):** cuenta regresiva del tiempo restante para completar la misión.
 
 ## Mecánicas de Juego
 
